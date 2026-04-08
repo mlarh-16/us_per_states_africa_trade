@@ -1,0 +1,121 @@
+state_name,state_code,year,flow,value_usd_billions
+Texas,TX,2020,export,4.892
+California,CA,2020,export,1.336
+Georgia,GA,2020,export,0.972
+Pennsylvania,PA,2020,export,0.818
+New Jersey,NJ,2020,export,0.718
+New York,NY,2020,export,0.694
+Florida,FL,2020,export,0.626
+Washington,WA,2020,export,0.501
+Massachusetts,MA,2020,export,0.257
+Missouri,MO,2020,export,0.1
+New Jersey,NJ,2020,import,5.202
+New York,NY,2020,import,4.743
+Pennsylvania,PA,2020,import,1.903
+California,CA,2020,import,1.824
+Texas,TX,2020,import,1.436
+Georgia,GA,2020,import,0.699
+Florida,FL,2020,import,0.44
+Massachusetts,MA,2020,import,0.214
+Washington,WA,2020,import,0.135
+Missouri,MO,2020,import,0.033
+Texas,TX,2021,export,6.407
+Georgia,GA,2021,export,1.265
+New York,NY,2021,export,1.262
+California,CA,2021,export,1.233
+New Jersey,NJ,2021,export,0.834
+Florida,FL,2021,export,0.804
+Pennsylvania,PA,2021,export,0.766
+Washington,WA,2021,export,0.322
+Massachusetts,MA,2021,export,0.228
+Missouri,MO,2021,export,0.135
+New Jersey,NJ,2021,import,8.834
+New York,NY,2021,import,5.445
+Pennsylvania,PA,2021,import,3.961
+California,CA,2021,import,3.576
+Texas,TX,2021,import,1.988
+Georgia,GA,2021,import,0.94
+Florida,FL,2021,import,0.794
+Massachusetts,MA,2021,import,0.259
+Washington,WA,2021,import,0.16
+Missouri,MO,2021,import,0.089
+Texas,TX,2022,export,8.258
+California,CA,2022,export,1.262
+Georgia,GA,2022,export,1.201
+New York,NY,2022,export,0.991
+Pennsylvania,PA,2022,export,0.821
+Florida,FL,2022,export,0.777
+New Jersey,NJ,2022,export,0.758
+Washington,WA,2022,export,0.615
+Massachusetts,MA,2022,export,0.214
+Missouri,MO,2022,export,0.179
+New Jersey,NJ,2022,import,10.734
+New York,NY,2022,import,6.081
+California,CA,2022,import,4.154
+Pennsylvania,PA,2022,import,4.004
+Texas,TX,2022,import,2.049
+Georgia,GA,2022,import,1.284
+Florida,FL,2022,import,0.917
+Massachusetts,MA,2022,import,0.264
+Washington,WA,2022,import,0.127
+Missouri,MO,2022,import,0.064
+Texas,TX,2023,export,7.951
+California,CA,2023,export,1.248
+Washington,WA,2023,export,1.102
+Georgia,GA,2023,export,1.044
+Pennsylvania,PA,2023,export,1.034
+New Jersey,NJ,2023,export,0.826
+Florida,FL,2023,export,0.799
+New York,NY,2023,export,0.794
+Massachusetts,MA,2023,export,0.159
+Missouri,MO,2023,export,0.139
+New Jersey,NJ,2023,import,9.187
+New York,NY,2023,import,4.659
+Pennsylvania,PA,2023,import,4.557
+California,CA,2023,import,3.704
+Texas,TX,2023,import,2.185
+Georgia,GA,2023,import,1.209
+Florida,FL,2023,import,0.887
+Washington,WA,2023,import,0.22
+Massachusetts,MA,2023,import,0.209
+Missouri,MO,2023,import,0.094
+Texas,TX,2024,export,10.037
+California,CA,2024,export,1.486
+Georgia,GA,2024,export,1.326
+Florida,FL,2024,export,0.989
+Washington,WA,2024,export,0.854
+Pennsylvania,PA,2024,export,0.841
+New Jersey,NJ,2024,export,0.695
+New York,NY,2024,export,0.641
+Massachusetts,MA,2024,export,0.183
+Missouri,MO,2024,export,0.173
+New Jersey,NJ,2024,import,9.485
+New York,NY,2024,import,6.235
+Pennsylvania,PA,2024,import,4.862
+California,CA,2024,import,3.094
+Texas,TX,2024,import,2.108
+Georgia,GA,2024,import,1.423
+Florida,FL,2024,import,0.891
+Massachusetts,MA,2024,import,0.262
+Washington,WA,2024,import,0.164
+Missouri,MO,2024,import,0.071
+Texas,TX,2025,export,13.153
+Georgia,GA,2025,export,1.578
+Washington,WA,2025,export,1.558
+California,CA,2025,export,1.399
+Florida,FL,2025,export,1.229
+Pennsylvania,PA,2025,export,0.871
+New Jersey,NJ,2025,export,0.751
+New York,NY,2025,export,0.607
+Massachusetts,MA,2025,export,0.247
+Missouri,MO,2025,export,0.22
+New Jersey,NJ,2025,import,9.067
+New York,NY,2025,import,8.429
+Pennsylvania,PA,2025,import,4.493
+California,CA,2025,import,2.667
+Texas,TX,2025,import,2.218
+Georgia,GA,2025,import,1.237
+Florida,FL,2025,import,0.997
+Massachusetts,MA,2025,import,0.269
+Washington,WA,2025,import,0.209
+Missouri,MO,2025,import,0.063

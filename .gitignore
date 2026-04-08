@@ -131,3 +131,6 @@ dmypy.json
 
 # Ignore DataSpell
 .idea/
+
+# Virtual environment (project-local)
+fifa_af_trade/

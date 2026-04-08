@@ -1,0 +1,109 @@
+state_name,flow,african_partners_count,year
+California,export,58,2024
+Florida,export,58,2024
+Georgia,export,58,2024
+Texas,export,58,2024
+Unidentified,export,58,2024
+Illinois,export,56,2024
+New Jersey,export,56,2024
+Ohio,export,55,2024
+Tennessee,export,55,2024
+Virginia,export,55,2024
+New York,export,54,2024
+North Carolina,export,54,2024
+Pennsylvania,export,54,2024
+Washington,export,54,2024
+Utah,export,52,2024
+Maryland,export,51,2024
+Massachusetts,export,51,2024
+Minnesota,export,50,2024
+Arizona,export,49,2024
+Colorado,export,49,2024
+Indiana,export,49,2024
+Michigan,export,49,2024
+Oregon,export,49,2024
+South Carolina,export,48,2024
+Alabama,export,47,2024
+Louisiana,export,47,2024
+Mississippi,export,47,2024
+Missouri,export,47,2024
+Wisconsin,export,47,2024
+Kentucky,export,46,2024
+Iowa,export,45,2024
+Kansas,export,44,2024
+Connecticut,export,43,2024
+Oklahoma,export,43,2024
+New Hampshire,export,41,2024
+Delaware,export,40,2024
+Idaho,export,40,2024
+Nevada,export,39,2024
+Rhode Island,export,39,2024
+Maine,export,38,2024
+North Dakota,export,37,2024
+Arkansas,export,36,2024
+Nebraska,export,36,2024
+District of Columbia,export,34,2024
+New Mexico,export,34,2024
+West Virginia,export,31,2024
+Montana,export,25,2024
+Vermont,export,23,2024
+Alaska,export,20,2024
+Wyoming,export,19,2024
+Puerto Rico,export,16,2024
+South Dakota,export,15,2024
+Hawaii,export,5,2024
+U.S. Virgin Islands,export,3,2024
+Unidentified,import,58,2024
+California,import,57,2024
+New Jersey,import,57,2024
+New York,import,57,2024
+Texas,import,57,2024
+Florida,import,55,2024
+Pennsylvania,import,51,2024
+Maryland,import,50,2024
+Georgia,import,48,2024
+Illinois,import,48,2024
+Arizona,import,47,2024
+Massachusetts,import,45,2024
+Virginia,import,44,2024
+Michigan,import,42,2024
+Minnesota,import,41,2024
+Ohio,import,41,2024
+Kansas,import,40,2024
+South Carolina,import,40,2024
+Tennessee,import,40,2024
+Washington,import,39,2024
+Indiana,import,38,2024
+Louisiana,import,37,2024
+North Carolina,import,37,2024
+Colorado,import,35,2024
+Oregon,import,35,2024
+Kentucky,import,34,2024
+Mississippi,import,33,2024
+Alabama,import,32,2024
+Connecticut,import,32,2024
+Nevada,import,30,2024
+Delaware,import,29,2024
+Wisconsin,import,29,2024
+Oklahoma,import,28,2024
+Utah,import,28,2024
+Missouri,import,27,2024
+Nebraska,import,27,2024
+Idaho,import,25,2024
+Rhode Island,import,25,2024
+District of Columbia,import,24,2024
+New Hampshire,import,24,2024
+North Dakota,import,24,2024
+Vermont,import,24,2024
+Iowa,import,23,2024
+New Mexico,import,23,2024
+Puerto Rico,import,19,2024
+Hawaii,import,18,2024
+South Dakota,import,17,2024
+Arkansas,import,16,2024
+Maine,import,15,2024
+Montana,import,15,2024
+West Virginia,import,13,2024
+Wyoming,import,13,2024
+Alaska,import,11,2024
+U.S. Virgin Islands,import,7,2024

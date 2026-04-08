@@ -1,0 +1,21 @@
+state_name,flow,african_partners_count,year
+California,export,58,2024
+Florida,export,58,2024
+Georgia,export,58,2024
+Texas,export,58,2024
+New Jersey,export,56,2024
+New York,export,54,2024
+Pennsylvania,export,54,2024
+Washington,export,54,2024
+Massachusetts,export,51,2024
+Missouri,export,47,2024
+California,import,57,2024
+New Jersey,import,57,2024
+New York,import,57,2024
+Texas,import,57,2024
+Florida,import,55,2024
+Pennsylvania,import,51,2024
+Georgia,import,48,2024
+Massachusetts,import,45,2024
+Washington,import,39,2024
+Missouri,import,27,2024

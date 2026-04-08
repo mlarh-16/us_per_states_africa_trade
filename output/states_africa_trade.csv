@@ -1,0 +1,648 @@
+state_name,state_code,year,flow,value_usd_billions
+Texas,TX,2020,export,4.892
+Louisiana,LA,2020,export,2.073
+California,CA,2020,export,1.336
+Maryland,MD,2020,export,1.103
+Illinois,IL,2020,export,1.004
+Georgia,GA,2020,export,0.972
+Pennsylvania,PA,2020,export,0.818
+Ohio,OH,2020,export,0.763
+New Jersey,NJ,2020,export,0.718
+New York,NY,2020,export,0.694
+Florida,FL,2020,export,0.626
+Virginia,VA,2020,export,0.581
+South Carolina,SC,2020,export,0.548
+Washington,WA,2020,export,0.501
+Unidentified,XX,2020,export,0.427
+Tennessee,TN,2020,export,0.406
+District of Columbia,DC,2020,export,0.339
+Alabama,AL,2020,export,0.33
+Wisconsin,WI,2020,export,0.321
+North Carolina,NC,2020,export,0.307
+Michigan,MI,2020,export,0.299
+Indiana,IN,2020,export,0.28
+Massachusetts,MA,2020,export,0.257
+Oklahoma,OK,2020,export,0.234
+Minnesota,MN,2020,export,0.178
+Kansas,KS,2020,export,0.169
+Arizona,AZ,2020,export,0.167
+Mississippi,MS,2020,export,0.155
+Connecticut,CT,2020,export,0.14
+Nebraska,NE,2020,export,0.14
+West Virginia,WV,2020,export,0.125
+Iowa,IA,2020,export,0.115
+Kentucky,KY,2020,export,0.107
+Delaware,DE,2020,export,0.105
+Missouri,MO,2020,export,0.1
+Oregon,OR,2020,export,0.089
+Utah,UT,2020,export,0.086
+Colorado,CO,2020,export,0.082
+Rhode Island,RI,2020,export,0.075
+Puerto Rico,PR,2020,export,0.074
+Arkansas,AR,2020,export,0.062
+Nevada,NV,2020,export,0.041
+New Mexico,NM,2020,export,0.032
+North Dakota,ND,2020,export,0.026
+Idaho,ID,2020,export,0.024
+New Hampshire,NH,2020,export,0.017
+Maine,ME,2020,export,0.014
+Montana,MT,2020,export,0.014
+Vermont,VT,2020,export,0.006
+Wyoming,WY,2020,export,0.004
+South Dakota,SD,2020,export,0.004
+Alaska,AK,2020,export,0.002
+Hawaii,HI,2020,export,0.0
+U.S. Virgin Islands,VI,2020,export,0.0
+New Jersey,NJ,2020,import,5.202
+New York,NY,2020,import,4.743
+Pennsylvania,PA,2020,import,1.903
+California,CA,2020,import,1.824
+Texas,TX,2020,import,1.436
+Louisiana,LA,2020,import,0.993
+Michigan,MI,2020,import,0.818
+Illinois,IL,2020,import,0.809
+Maryland,MD,2020,import,0.714
+Georgia,GA,2020,import,0.699
+Florida,FL,2020,import,0.44
+Ohio,OH,2020,import,0.426
+Hawaii,HI,2020,import,0.333
+North Carolina,NC,2020,import,0.315
+South Carolina,SC,2020,import,0.297
+Alabama,AL,2020,import,0.28
+Delaware,DE,2020,import,0.236
+Virginia,VA,2020,import,0.227
+Oklahoma,OK,2020,import,0.214
+Massachusetts,MA,2020,import,0.214
+Puerto Rico,PR,2020,import,0.177
+Tennessee,TN,2020,import,0.149
+Washington,WA,2020,import,0.135
+Kentucky,KY,2020,import,0.102
+Indiana,IN,2020,import,0.091
+Minnesota,MN,2020,import,0.09
+Nevada,NV,2020,import,0.085
+Mississippi,MS,2020,import,0.085
+Arizona,AZ,2020,import,0.082
+Unidentified,XX,2020,import,0.076
+Connecticut,CT,2020,import,0.072
+Oregon,OR,2020,import,0.064
+Wisconsin,WI,2020,import,0.06
+Utah,UT,2020,import,0.044
+U.S. Virgin Islands,VI,2020,import,0.041
+Colorado,CO,2020,import,0.034
+North Dakota,ND,2020,import,0.034
+Missouri,MO,2020,import,0.033
+Kansas,KS,2020,import,0.023
+District of Columbia,DC,2020,import,0.022
+Iowa,IA,2020,import,0.019
+Rhode Island,RI,2020,import,0.014
+Vermont,VT,2020,import,0.014
+Arkansas,AR,2020,import,0.013
+Nebraska,NE,2020,import,0.013
+New Hampshire,NH,2020,import,0.011
+Idaho,ID,2020,import,0.01
+Maine,ME,2020,import,0.007
+South Dakota,SD,2020,import,0.003
+West Virginia,WV,2020,import,0.003
+Montana,MT,2020,import,0.002
+New Mexico,NM,2020,import,0.002
+Alaska,AK,2020,import,0.001
+Wyoming,WY,2020,import,0.0
+Texas,TX,2021,export,6.407
+Louisiana,LA,2021,export,2.117
+Georgia,GA,2021,export,1.265
+New York,NY,2021,export,1.262
+Maryland,MD,2021,export,1.26
+California,CA,2021,export,1.233
+Illinois,IL,2021,export,1.17
+New Jersey,NJ,2021,export,0.834
+Florida,FL,2021,export,0.804
+Ohio,OH,2021,export,0.798
+Pennsylvania,PA,2021,export,0.766
+Virginia,VA,2021,export,0.743
+Michigan,MI,2021,export,0.701
+South Carolina,SC,2021,export,0.681
+Wisconsin,WI,2021,export,0.555
+Unidentified,XX,2021,export,0.507
+Tennessee,TN,2021,export,0.5
+Oklahoma,OK,2021,export,0.418
+Alabama,AL,2021,export,0.404
+Washington,WA,2021,export,0.322
+District of Columbia,DC,2021,export,0.284
+North Carolina,NC,2021,export,0.279
+Indiana,IN,2021,export,0.269
+Iowa,IA,2021,export,0.255
+Kentucky,KY,2021,export,0.25
+Massachusetts,MA,2021,export,0.228
+Mississippi,MS,2021,export,0.225
+West Virginia,WV,2021,export,0.22
+Minnesota,MN,2021,export,0.2
+Nebraska,NE,2021,export,0.169
+Arkansas,AR,2021,export,0.168
+Arizona,AZ,2021,export,0.166
+Kansas,KS,2021,export,0.163
+Connecticut,CT,2021,export,0.143
+Missouri,MO,2021,export,0.135
+Oregon,OR,2021,export,0.109
+Rhode Island,RI,2021,export,0.104
+Colorado,CO,2021,export,0.101
+Puerto Rico,PR,2021,export,0.099
+Utah,UT,2021,export,0.074
+Delaware,DE,2021,export,0.073
+Nevada,NV,2021,export,0.056
+North Dakota,ND,2021,export,0.056
+Idaho,ID,2021,export,0.034
+Maine,ME,2021,export,0.031
+New Mexico,NM,2021,export,0.03
+New Hampshire,NH,2021,export,0.022
+Montana,MT,2021,export,0.01
+Vermont,VT,2021,export,0.01
+South Dakota,SD,2021,export,0.007
+Wyoming,WY,2021,export,0.003
+Alaska,AK,2021,export,0.003
+Hawaii,HI,2021,export,0.001
+U.S. Virgin Islands,VI,2021,export,0.0
+New Jersey,NJ,2021,import,8.834
+New York,NY,2021,import,5.445
+Pennsylvania,PA,2021,import,3.961
+California,CA,2021,import,3.576
+Louisiana,LA,2021,import,1.994
+Texas,TX,2021,import,1.988
+Michigan,MI,2021,import,1.368
+Maryland,MD,2021,import,1.269
+Illinois,IL,2021,import,0.958
+Georgia,GA,2021,import,0.94
+Alabama,AL,2021,import,0.832
+Florida,FL,2021,import,0.794
+Hawaii,HI,2021,import,0.674
+Ohio,OH,2021,import,0.568
+Puerto Rico,PR,2021,import,0.486
+South Carolina,SC,2021,import,0.444
+North Carolina,NC,2021,import,0.369
+Virginia,VA,2021,import,0.332
+Tennessee,TN,2021,import,0.274
+Massachusetts,MA,2021,import,0.259
+Delaware,DE,2021,import,0.256
+U.S. Virgin Islands,VI,2021,import,0.193
+Oklahoma,OK,2021,import,0.188
+Connecticut,CT,2021,import,0.182
+Washington,WA,2021,import,0.16
+Kentucky,KY,2021,import,0.153
+Indiana,IN,2021,import,0.129
+Unidentified,XX,2021,import,0.107
+Mississippi,MS,2021,import,0.102
+Missouri,MO,2021,import,0.089
+Wisconsin,WI,2021,import,0.081
+Nevada,NV,2021,import,0.079
+Colorado,CO,2021,import,0.064
+Oregon,OR,2021,import,0.063
+Minnesota,MN,2021,import,0.057
+Utah,UT,2021,import,0.054
+Arizona,AZ,2021,import,0.052
+Iowa,IA,2021,import,0.034
+Kansas,KS,2021,import,0.033
+Arkansas,AR,2021,import,0.031
+Maine,ME,2021,import,0.031
+New Hampshire,NH,2021,import,0.022
+Vermont,VT,2021,import,0.017
+North Dakota,ND,2021,import,0.016
+Rhode Island,RI,2021,import,0.015
+Idaho,ID,2021,import,0.014
+West Virginia,WV,2021,import,0.009
+Nebraska,NE,2021,import,0.009
+Alaska,AK,2021,import,0.007
+District of Columbia,DC,2021,import,0.006
+South Dakota,SD,2021,import,0.005
+New Mexico,NM,2021,import,0.002
+Wyoming,WY,2021,import,0.002
+Montana,MT,2021,import,0.002
+Texas,TX,2022,export,8.258
+Louisiana,LA,2022,export,2.781
+Illinois,IL,2022,export,1.355
+California,CA,2022,export,1.262
+Georgia,GA,2022,export,1.201
+Maryland,MD,2022,export,1.17
+Ohio,OH,2022,export,0.992
+New York,NY,2022,export,0.991
+Michigan,MI,2022,export,0.907
+Virginia,VA,2022,export,0.893
+South Carolina,SC,2022,export,0.844
+Pennsylvania,PA,2022,export,0.821
+Florida,FL,2022,export,0.777
+New Jersey,NJ,2022,export,0.758
+Washington,WA,2022,export,0.615
+Unidentified,XX,2022,export,0.602
+Wisconsin,WI,2022,export,0.553
+Tennessee,TN,2022,export,0.543
+Alabama,AL,2022,export,0.481
+District of Columbia,DC,2022,export,0.392
+Indiana,IN,2022,export,0.35
+Nebraska,NE,2022,export,0.34
+Oklahoma,OK,2022,export,0.339
+North Carolina,NC,2022,export,0.319
+Kansas,KS,2022,export,0.27
+Mississippi,MS,2022,export,0.251
+Kentucky,KY,2022,export,0.232
+Massachusetts,MA,2022,export,0.214
+Arizona,AZ,2022,export,0.203
+Iowa,IA,2022,export,0.2
+Minnesota,MN,2022,export,0.186
+Missouri,MO,2022,export,0.179
+Maine,ME,2022,export,0.161
+West Virginia,WV,2022,export,0.129
+Utah,UT,2022,export,0.115
+Connecticut,CT,2022,export,0.114
+Arkansas,AR,2022,export,0.106
+Colorado,CO,2022,export,0.104
+Rhode Island,RI,2022,export,0.098
+North Dakota,ND,2022,export,0.094
+Puerto Rico,PR,2022,export,0.089
+Oregon,OR,2022,export,0.082
+Delaware,DE,2022,export,0.053
+Nevada,NV,2022,export,0.045
+New Mexico,NM,2022,export,0.038
+New Hampshire,NH,2022,export,0.025
+Idaho,ID,2022,export,0.021
+Montana,MT,2022,export,0.016
+Vermont,VT,2022,export,0.012
+Alaska,AK,2022,export,0.007
+South Dakota,SD,2022,export,0.005
+Wyoming,WY,2022,export,0.004
+Hawaii,HI,2022,export,0.001
+U.S. Virgin Islands,VI,2022,export,0.0
+New Jersey,NJ,2022,import,10.734
+New York,NY,2022,import,6.081
+California,CA,2022,import,4.154
+Pennsylvania,PA,2022,import,4.004
+Texas,TX,2022,import,2.049
+Illinois,IL,2022,import,1.71
+Maryland,MD,2022,import,1.54
+Louisiana,LA,2022,import,1.405
+Georgia,GA,2022,import,1.284
+Michigan,MI,2022,import,1.144
+Florida,FL,2022,import,0.917
+Delaware,DE,2022,import,0.693
+Kentucky,KY,2022,import,0.652
+Ohio,OH,2022,import,0.612
+Alabama,AL,2022,import,0.508
+Tennessee,TN,2022,import,0.473
+North Carolina,NC,2022,import,0.463
+South Carolina,SC,2022,import,0.439
+Virginia,VA,2022,import,0.334
+Puerto Rico,PR,2022,import,0.319
+Massachusetts,MA,2022,import,0.264
+Oklahoma,OK,2022,import,0.258
+Mississippi,MS,2022,import,0.217
+Minnesota,MN,2022,import,0.146
+Washington,WA,2022,import,0.127
+Indiana,IN,2022,import,0.123
+Wisconsin,WI,2022,import,0.12
+Connecticut,CT,2022,import,0.118
+Unidentified,XX,2022,import,0.114
+Nevada,NV,2022,import,0.08
+Arizona,AZ,2022,import,0.08
+Missouri,MO,2022,import,0.064
+Oregon,OR,2022,import,0.063
+District of Columbia,DC,2022,import,0.062
+Colorado,CO,2022,import,0.061
+Utah,UT,2022,import,0.057
+Kansas,KS,2022,import,0.056
+Rhode Island,RI,2022,import,0.042
+U.S. Virgin Islands,VI,2022,import,0.041
+Hawaii,HI,2022,import,0.037
+Vermont,VT,2022,import,0.037
+Arkansas,AR,2022,import,0.019
+New Hampshire,NH,2022,import,0.017
+Idaho,ID,2022,import,0.016
+Maine,ME,2022,import,0.014
+West Virginia,WV,2022,import,0.01
+North Dakota,ND,2022,import,0.009
+Iowa,IA,2022,import,0.008
+Nebraska,NE,2022,import,0.008
+South Dakota,SD,2022,import,0.006
+Alaska,AK,2022,import,0.004
+New Mexico,NM,2022,import,0.002
+Wyoming,WY,2022,import,0.002
+Montana,MT,2022,import,0.001
+Texas,TX,2023,export,7.951
+Louisiana,LA,2023,export,2.224
+Illinois,IL,2023,export,1.407
+California,CA,2023,export,1.248
+Maryland,MD,2023,export,1.224
+South Carolina,SC,2023,export,1.208
+Washington,WA,2023,export,1.102
+Georgia,GA,2023,export,1.044
+Pennsylvania,PA,2023,export,1.034
+New Jersey,NJ,2023,export,0.826
+Florida,FL,2023,export,0.799
+New York,NY,2023,export,0.794
+Unidentified,XX,2023,export,0.628
+Michigan,MI,2023,export,0.603
+Ohio,OH,2023,export,0.528
+Virginia,VA,2023,export,0.499
+Indiana,IN,2023,export,0.453
+Tennessee,TN,2023,export,0.443
+District of Columbia,DC,2023,export,0.429
+Wisconsin,WI,2023,export,0.397
+Kansas,KS,2023,export,0.39
+Arizona,AZ,2023,export,0.344
+North Carolina,NC,2023,export,0.344
+Alabama,AL,2023,export,0.27
+Minnesota,MN,2023,export,0.262
+Iowa,IA,2023,export,0.213
+Oklahoma,OK,2023,export,0.204
+Mississippi,MS,2023,export,0.199
+Kentucky,KY,2023,export,0.165
+Massachusetts,MA,2023,export,0.159
+Missouri,MO,2023,export,0.139
+Connecticut,CT,2023,export,0.131
+Utah,UT,2023,export,0.114
+Nebraska,NE,2023,export,0.112
+Maine,ME,2023,export,0.102
+Colorado,CO,2023,export,0.092
+Rhode Island,RI,2023,export,0.09
+Puerto Rico,PR,2023,export,0.07
+North Dakota,ND,2023,export,0.067
+Nevada,NV,2023,export,0.066
+Oregon,OR,2023,export,0.062
+Delaware,DE,2023,export,0.053
+West Virginia,WV,2023,export,0.049
+Arkansas,AR,2023,export,0.044
+Idaho,ID,2023,export,0.02
+Montana,MT,2023,export,0.017
+New Hampshire,NH,2023,export,0.016
+Hawaii,HI,2023,export,0.013
+New Mexico,NM,2023,export,0.012
+Alaska,AK,2023,export,0.007
+Vermont,VT,2023,export,0.006
+South Dakota,SD,2023,export,0.004
+Wyoming,WY,2023,export,0.002
+U.S. Virgin Islands,VI,2023,export,0.0
+New Jersey,NJ,2023,import,9.187
+New York,NY,2023,import,4.659
+Pennsylvania,PA,2023,import,4.557
+California,CA,2023,import,3.704
+Illinois,IL,2023,import,2.64
+Texas,TX,2023,import,2.185
+Maryland,MD,2023,import,1.707
+Georgia,GA,2023,import,1.209
+Florida,FL,2023,import,0.887
+Louisiana,LA,2023,import,0.875
+Michigan,MI,2023,import,0.853
+Puerto Rico,PR,2023,import,0.775
+North Carolina,NC,2023,import,0.478
+South Carolina,SC,2023,import,0.476
+Ohio,OH,2023,import,0.417
+Alabama,AL,2023,import,0.367
+Kentucky,KY,2023,import,0.358
+Delaware,DE,2023,import,0.328
+Virginia,VA,2023,import,0.289
+Tennessee,TN,2023,import,0.257
+Oklahoma,OK,2023,import,0.25
+Washington,WA,2023,import,0.22
+Massachusetts,MA,2023,import,0.209
+Mississippi,MS,2023,import,0.207
+Connecticut,CT,2023,import,0.178
+Minnesota,MN,2023,import,0.142
+Hawaii,HI,2023,import,0.125
+Unidentified,XX,2023,import,0.124
+Indiana,IN,2023,import,0.116
+Missouri,MO,2023,import,0.094
+Wisconsin,WI,2023,import,0.071
+Arizona,AZ,2023,import,0.066
+Nevada,NV,2023,import,0.066
+Colorado,CO,2023,import,0.062
+Utah,UT,2023,import,0.054
+U.S. Virgin Islands,VI,2023,import,0.052
+Oregon,OR,2023,import,0.051
+Rhode Island,RI,2023,import,0.038
+Idaho,ID,2023,import,0.036
+Kansas,KS,2023,import,0.031
+Vermont,VT,2023,import,0.029
+North Dakota,ND,2023,import,0.024
+Iowa,IA,2023,import,0.021
+New Hampshire,NH,2023,import,0.018
+Arkansas,AR,2023,import,0.015
+South Dakota,SD,2023,import,0.01
+District of Columbia,DC,2023,import,0.009
+Nebraska,NE,2023,import,0.009
+West Virginia,WV,2023,import,0.007
+New Mexico,NM,2023,import,0.005
+Maine,ME,2023,import,0.004
+Montana,MT,2023,import,0.003
+Alaska,AK,2023,import,0.003
+Wyoming,WY,2023,import,0.001
+Texas,TX,2024,export,10.037
+Louisiana,LA,2024,export,3.318
+California,CA,2024,export,1.486
+Maryland,MD,2024,export,1.45
+Illinois,IL,2024,export,1.432
+Georgia,GA,2024,export,1.326
+South Carolina,SC,2024,export,1.008
+Florida,FL,2024,export,0.989
+Washington,WA,2024,export,0.854
+Pennsylvania,PA,2024,export,0.841
+Virginia,VA,2024,export,0.708
+Michigan,MI,2024,export,0.704
+New Jersey,NJ,2024,export,0.695
+New York,NY,2024,export,0.641
+Unidentified,XX,2024,export,0.612
+District of Columbia,DC,2024,export,0.552
+Ohio,OH,2024,export,0.54
+Indiana,IN,2024,export,0.444
+North Carolina,NC,2024,export,0.435
+Tennessee,TN,2024,export,0.328
+Wisconsin,WI,2024,export,0.321
+Kansas,KS,2024,export,0.297
+Alabama,AL,2024,export,0.296
+Arizona,AZ,2024,export,0.281
+Mississippi,MS,2024,export,0.257
+Oklahoma,OK,2024,export,0.244
+Kentucky,KY,2024,export,0.243
+Iowa,IA,2024,export,0.229
+Minnesota,MN,2024,export,0.205
+Connecticut,CT,2024,export,0.202
+Massachusetts,MA,2024,export,0.183
+Missouri,MO,2024,export,0.173
+Colorado,CO,2024,export,0.148
+Utah,UT,2024,export,0.115
+Maine,ME,2024,export,0.095
+Rhode Island,RI,2024,export,0.076
+Nebraska,NE,2024,export,0.075
+Oregon,OR,2024,export,0.074
+Delaware,DE,2024,export,0.071
+Arkansas,AR,2024,export,0.07
+Puerto Rico,PR,2024,export,0.064
+Nevada,NV,2024,export,0.059
+North Dakota,ND,2024,export,0.042
+Montana,MT,2024,export,0.034
+West Virginia,WV,2024,export,0.031
+Idaho,ID,2024,export,0.02
+New Hampshire,NH,2024,export,0.019
+South Dakota,SD,2024,export,0.017
+New Mexico,NM,2024,export,0.011
+Vermont,VT,2024,export,0.007
+U.S. Virgin Islands,VI,2024,export,0.006
+Wyoming,WY,2024,export,0.006
+Alaska,AK,2024,export,0.003
+Hawaii,HI,2024,export,0.0
+New Jersey,NJ,2024,import,9.485
+New York,NY,2024,import,6.235
+Pennsylvania,PA,2024,import,4.862
+California,CA,2024,import,3.094
+Texas,TX,2024,import,2.108
+Illinois,IL,2024,import,1.891
+Maryland,MD,2024,import,1.751
+Georgia,GA,2024,import,1.423
+Louisiana,LA,2024,import,1.354
+Florida,FL,2024,import,0.891
+Puerto Rico,PR,2024,import,0.607
+Michigan,MI,2024,import,0.587
+North Carolina,NC,2024,import,0.474
+Alabama,AL,2024,import,0.432
+South Carolina,SC,2024,import,0.416
+Virginia,VA,2024,import,0.353
+Ohio,OH,2024,import,0.337
+Tennessee,TN,2024,import,0.281
+Kentucky,KY,2024,import,0.277
+Delaware,DE,2024,import,0.267
+Massachusetts,MA,2024,import,0.262
+Oklahoma,OK,2024,import,0.251
+Mississippi,MS,2024,import,0.246
+Oregon,OR,2024,import,0.193
+Minnesota,MN,2024,import,0.174
+Washington,WA,2024,import,0.164
+Connecticut,CT,2024,import,0.16
+Unidentified,XX,2024,import,0.137
+Iowa,IA,2024,import,0.125
+Indiana,IN,2024,import,0.115
+Arizona,AZ,2024,import,0.094
+Nevada,NV,2024,import,0.084
+Missouri,MO,2024,import,0.071
+Wisconsin,WI,2024,import,0.061
+Colorado,CO,2024,import,0.059
+Arkansas,AR,2024,import,0.038
+Utah,UT,2024,import,0.035
+Kansas,KS,2024,import,0.034
+Rhode Island,RI,2024,import,0.025
+Hawaii,HI,2024,import,0.023
+Vermont,VT,2024,import,0.018
+New Hampshire,NH,2024,import,0.017
+North Dakota,ND,2024,import,0.016
+Nebraska,NE,2024,import,0.011
+South Dakota,SD,2024,import,0.01
+Maine,ME,2024,import,0.008
+West Virginia,WV,2024,import,0.008
+Idaho,ID,2024,import,0.004
+District of Columbia,DC,2024,import,0.004
+New Mexico,NM,2024,import,0.003
+Montana,MT,2024,import,0.003
+Wyoming,WY,2024,import,0.001
+Alaska,AK,2024,import,0.001
+U.S. Virgin Islands,VI,2024,import,0.001
+Texas,TX,2025,export,13.153
+Louisiana,LA,2025,export,6.327
+Maryland,MD,2025,export,1.704
+Illinois,IL,2025,export,1.679
+Georgia,GA,2025,export,1.578
+Washington,WA,2025,export,1.558
+California,CA,2025,export,1.399
+Florida,FL,2025,export,1.229
+Pennsylvania,PA,2025,export,0.871
+South Carolina,SC,2025,export,0.824
+New Jersey,NJ,2025,export,0.751
+Michigan,MI,2025,export,0.707
+Unidentified,XX,2025,export,0.692
+Virginia,VA,2025,export,0.686
+New York,NY,2025,export,0.607
+North Carolina,NC,2025,export,0.56
+District of Columbia,DC,2025,export,0.525
+Ohio,OH,2025,export,0.511
+Indiana,IN,2025,export,0.484
+Wisconsin,WI,2025,export,0.454
+Tennessee,TN,2025,export,0.374
+Arizona,AZ,2025,export,0.303
+Alabama,AL,2025,export,0.274
+Kansas,KS,2025,export,0.256
+Massachusetts,MA,2025,export,0.247
+Iowa,IA,2025,export,0.246
+Kentucky,KY,2025,export,0.231
+Mississippi,MS,2025,export,0.225
+Missouri,MO,2025,export,0.22
+Minnesota,MN,2025,export,0.208
+Connecticut,CT,2025,export,0.195
+Oklahoma,OK,2025,export,0.19
+Colorado,CO,2025,export,0.173
+Utah,UT,2025,export,0.136
+Nebraska,NE,2025,export,0.117
+Oregon,OR,2025,export,0.107
+Arkansas,AR,2025,export,0.104
+Nevada,NV,2025,export,0.087
+Rhode Island,RI,2025,export,0.075
+Delaware,DE,2025,export,0.059
+North Dakota,ND,2025,export,0.05
+Puerto Rico,PR,2025,export,0.046
+West Virginia,WV,2025,export,0.045
+Idaho,ID,2025,export,0.04
+New Mexico,NM,2025,export,0.026
+Maine,ME,2025,export,0.022
+New Hampshire,NH,2025,export,0.022
+Montana,MT,2025,export,0.012
+Vermont,VT,2025,export,0.012
+Wyoming,WY,2025,export,0.006
+Alaska,AK,2025,export,0.006
+South Dakota,SD,2025,export,0.003
+Hawaii,HI,2025,export,0.002
+New Jersey,NJ,2025,import,9.067
+New York,NY,2025,import,8.429
+Pennsylvania,PA,2025,import,4.493
+Illinois,IL,2025,import,2.67
+California,CA,2025,import,2.667
+Louisiana,LA,2025,import,2.328
+Texas,TX,2025,import,2.218
+Maryland,MD,2025,import,1.584
+Georgia,GA,2025,import,1.237
+Florida,FL,2025,import,0.997
+North Carolina,NC,2025,import,0.694
+Michigan,MI,2025,import,0.645
+Ohio,OH,2025,import,0.6
+Virginia,VA,2025,import,0.563
+South Carolina,SC,2025,import,0.514
+Connecticut,CT,2025,import,0.355
+Kentucky,KY,2025,import,0.354
+Alabama,AL,2025,import,0.321
+Puerto Rico,PR,2025,import,0.318
+Massachusetts,MA,2025,import,0.269
+Oklahoma,OK,2025,import,0.267
+Hawaii,HI,2025,import,0.232
+Tennessee,TN,2025,import,0.231
+Mississippi,MS,2025,import,0.222
+Washington,WA,2025,import,0.209
+Delaware,DE,2025,import,0.184
+Minnesota,MN,2025,import,0.18
+Unidentified,XX,2025,import,0.167
+Indiana,IN,2025,import,0.147
+Oregon,OR,2025,import,0.115
+Iowa,IA,2025,import,0.11
+Colorado,CO,2025,import,0.079
+Wisconsin,WI,2025,import,0.073
+Arizona,AZ,2025,import,0.072
+Missouri,MO,2025,import,0.063
+Nevada,NV,2025,import,0.06
+Rhode Island,RI,2025,import,0.039
+Kansas,KS,2025,import,0.035
+North Dakota,ND,2025,import,0.032
+Utah,UT,2025,import,0.024
+Arkansas,AR,2025,import,0.022
+Vermont,VT,2025,import,0.018
+District of Columbia,DC,2025,import,0.016
+New Hampshire,NH,2025,import,0.016
+Nebraska,NE,2025,import,0.015
+Maine,ME,2025,import,0.015
+Idaho,ID,2025,import,0.014
+South Dakota,SD,2025,import,0.009
+West Virginia,WV,2025,import,0.008
+U.S. Virgin Islands,VI,2025,import,0.006
+Wyoming,WY,2025,import,0.004
+New Mexico,NM,2025,import,0.003
+Montana,MT,2025,import,0.003
+Alaska,AK,2025,import,0.001
